@@ -1,0 +1,1384 @@
+{
+ "actualizado": "2026-12-02",
+ "propiedades": {
+  "KP615816": {
+   "alta": "2026-12-02",
+   "precio_num": 60000,
+   "moneda": "usd",
+   "op": "V",
+   "fotos": {
+    "hero": "6734e0757fffa45d8c0fedab16c79514",
+    "a": "75b9a01d979b5b877f4b8208500da7e5",
+    "b": "a493445db9d050da09d1161aafaa2247"
+   },
+   "badge": null,
+   "badge_desde": null,
+   "v": 3,
+   "flyer": {
+    "titulo": "DEPARTAMENTO 2 AMBIENTES",
+    "operacion": "EN VENTA",
+    "subtitulo": "Con cochera y baulera · Apto crédito",
+    "loc1": "25 de Mayo 332",
+    "loc2": "Quilmes Centro",
+    "features": [
+     [
+      "piso",
+      "2.º piso"
+     ],
+     [
+      "dorm",
+      "1<br>dormitorio"
+     ],
+     [
+      "bano",
+      "1<br>baño"
+     ],
+     [
+      "cochera",
+      "Cochera<br>y baulera"
+     ],
+     [
+      "sup",
+      "38 m²<br>totales"
+     ],
+     [
+      "credito",
+      "Apto<br>crédito"
+     ]
+    ]
+   },
+   "app": {
+    "titulo": "Departamento 2 Ambientes",
+    "tipo": "Departamento",
+    "dir": "25 de Mayo 332",
+    "zona": "Quilmes Centro",
+    "f": [
+     "2.º piso",
+     "1 dormitorio",
+     "Cochera y baulera"
+    ]
+   },
+   "badge_en_flyer": null
+  },
+  "KP607646": {
+   "alta": "2026-12-02",
+   "precio_num": 11500000,
+   "moneda": "ars",
+   "op": "A",
+   "fotos": {
+    "hero": "f05ba081362a882cacef59e0b9ea279e",
+    "a": "acb88e3bbe36f22d4d3920b804bb68c5",
+    "b": "6e89e55143ea659f34f7f5352ddb317e"
+   },
+   "badge": null,
+   "badge_desde": null,
+   "v": 3,
+   "flyer": {
+    "titulo": "LOCAL COMERCIAL 400 M²",
+    "operacion": "EN ALQUILER",
+    "subtitulo": "En dos plantas · Bernal Centro",
+    "loc1": "Belgrano 365",
+    "loc2": "Bernal Centro · Quilmes",
+    "features": [
+     [
+      "sup",
+      "400 m²<br>totales"
+     ],
+     [
+      "oficina",
+      "350 m²<br>cubiertos"
+     ],
+     [
+      "patio",
+      "50 m²<br>descubiertos"
+     ],
+     [
+      "piso",
+      "Dos<br>plantas"
+     ],
+     [
+      "bano",
+      "2<br>baños"
+     ]
+    ]
+   },
+   "app": {
+    "titulo": "Local Comercial 400 m²",
+    "tipo": "Comercial",
+    "dir": "Belgrano 365",
+    "zona": "Bernal Centro · Quilmes",
+    "f": [
+     "400 m² totales",
+     "Dos plantas",
+     "2 baños"
+    ]
+   },
+   "badge_en_flyer": null
+  },
+  "KP605929": {
+   "alta": "2026-12-02",
+   "precio_num": 1700000,
+   "moneda": "ars",
+   "op": "A",
+   "fotos": {
+    "hero": "07575a3a57361269ec0a1910afb53737",
+    "a": "b66c8e3a365cbaf780dc83c8a7d5e561",
+    "b": "ed0d81d0390bf50fa338140ad0b3241b"
+   },
+   "badge": null,
+   "badge_desde": null,
+   "v": 3,
+   "flyer": {
+    "titulo": "LOCAL COMERCIAL",
+    "operacion": "EN ALQUILER",
+    "subtitulo": "Frente a la UCALP · Bernal Centro",
+    "loc1": "25 de Mayo 62",
+    "loc2": "Bernal Centro · Quilmes",
+    "features": [
+     [
+      "sup",
+      "40 m²<br>cubiertos"
+     ],
+     [
+      "amb",
+      "2<br>ambientes"
+     ],
+     [
+      "bano",
+      "2<br>baños"
+     ],
+     [
+      "piso",
+      "Planta<br>baja"
+     ]
+    ]
+   },
+   "app": {
+    "titulo": "Local Comercial",
+    "tipo": "Comercial",
+    "dir": "25 de Mayo 62",
+    "zona": "Bernal Centro · Quilmes",
+    "f": [
+     "40 m² cubiertos",
+     "2 ambientes",
+     "2 baños"
+    ]
+   },
+   "badge_en_flyer": null
+  },
+  "KP602728": {
+   "alta": "2026-12-02",
+   "precio_num": 169000,
+   "moneda": "usd",
+   "op": "V",
+   "fotos": {
+    "hero": "99d9d37579258e17af30e956cd8c854e",
+    "a": "f1e04f134846a62520a9ec38e1201c9b",
+    "b": "3ba82bb17e5e28f5a213771e50a277eb"
+   },
+   "badge": null,
+   "badge_desde": null,
+   "v": 3,
+   "flyer": {
+    "titulo": "DEPARTAMENTO 3 AMBIENTES",
+    "operacion": "EN VENTA",
+    "subtitulo": "Con cochera, balcón y amenities",
+    "loc1": "25 de Mayo 66",
+    "loc2": "Bernal Centro · Quilmes",
+    "features": [
+     [
+      "piso",
+      "4.º piso"
+     ],
+     [
+      "dorm",
+      "2<br>dormitorios"
+     ],
+     [
+      "bano",
+      "1<br>baño"
+     ],
+     [
+      "sup",
+      "75 m²<br>totales"
+     ],
+     [
+      "cochera",
+      "Cochera"
+     ],
+     [
+      "pileta",
+      "Pileta<br>(amenities)"
+     ]
+    ]
+   },
+   "app": {
+    "titulo": "Departamento 3 Ambientes",
+    "tipo": "Departamento",
+    "dir": "25 de Mayo 66",
+    "zona": "Bernal Centro · Quilmes",
+    "f": [
+     "4.º piso",
+     "2 dormitorios",
+     "Cochera"
+    ]
+   },
+   "badge_en_flyer": null
+  },
+  "KP581731": {
+   "alta": "2026-12-02",
+   "precio_num": 85000,
+   "moneda": "usd",
+   "op": "V",
+   "fotos": {
+    "hero": "8b503a0bc39926e6be9b9e6265fab66a",
+    "a": "b0f1dcf63eef3a3bfd2fc1ee9688520b",
+    "b": "6fbaedc4ca588c1679e897ea86d0bb74"
+   },
+   "badge": null,
+   "badge_desde": null,
+   "v": 3,
+   "flyer": {
+    "titulo": "CASA 3 AMBIENTES",
+    "operacion": "EN VENTA",
+    "subtitulo": "Con galería y doble cochera · Hudson",
+    "loc1": "Calle 50 6020",
+    "loc2": "Hudson · Berazategui",
+    "features": [
+     [
+      "terreno",
+      "217 m²<br>de terreno"
+     ],
+     [
+      "sup",
+      "146 m²<br>cubiertos"
+     ],
+     [
+      "dorm",
+      "2<br>dormitorios"
+     ],
+     [
+      "bano",
+      "2<br>baños"
+     ],
+     [
+      "cochera",
+      "Cochera<br>doble"
+     ]
+    ]
+   },
+   "app": {
+    "titulo": "Casa 3 Ambientes",
+    "tipo": "Casa",
+    "dir": "Calle 50 6020",
+    "zona": "Hudson · Berazategui",
+    "f": [
+     "2 dormitorios",
+     "2 baños",
+     "146 m² cubiertos"
+    ]
+   },
+   "badge_en_flyer": null
+  },
+  "KP574601": {
+   "alta": "2026-12-02",
+   "precio_num": 109000,
+   "moneda": "usd",
+   "op": "V",
+   "fotos": {
+    "hero": "66d47bdca0d86ee51693db198d0aaf05",
+    "a": "0d23c1cd9d9f02810a8df3fcef1dab6d",
+    "b": "f97f96aa29c678aa4bb02d1c51a3c265"
+   },
+   "badge": null,
+   "badge_desde": null,
+   "v": 3,
+   "flyer": {
+    "titulo": "CASA 4 AMBIENTES",
+    "operacion": "EN VENTA",
+    "subtitulo": "Con pileta, quincho y cochera",
+    "loc1": "Miguel Cané 4132",
+    "loc2": "Quilmes Oeste",
+    "features": [
+     [
+      "terreno",
+      "300 m²<br>de terreno"
+     ],
+     [
+      "sup",
+      "180 m²<br>cubiertos"
+     ],
+     [
+      "dorm",
+      "3<br>dormitorios"
+     ],
+     [
+      "bano",
+      "2<br>baños"
+     ],
+     [
+      "pileta",
+      "Pileta y<br>quincho"
+     ],
+     [
+      "cochera",
+      "Cochera<br>x 3"
+     ]
+    ]
+   },
+   "app": {
+    "titulo": "Casa 4 Ambientes",
+    "tipo": "Casa",
+    "dir": "Miguel Cané 4132",
+    "zona": "Quilmes Oeste",
+    "f": [
+     "3 dormitorios",
+     "2 baños",
+     "Pileta y quincho"
+    ]
+   },
+   "badge_en_flyer": null
+  },
+  "KP574427": {
+   "alta": "2026-12-02",
+   "precio_num": 73000,
+   "moneda": "usd",
+   "op": "V",
+   "fotos": {
+    "hero": "7b70b864a047a0001611a9d3411e12b2",
+    "a": "3bdf4c11d33bfb29ef2f34001aa363b9",
+    "b": "16437f263d91faff4bcbaa60aab3ef26"
+   },
+   "badge": null,
+   "badge_desde": null,
+   "v": 3,
+   "flyer": {
+    "titulo": "CASA 4 AMBIENTES",
+    "operacion": "EN VENTA",
+    "subtitulo": "Con cochera, jardín y terraza",
+    "loc1": "Rep. del Líbano 2985",
+    "loc2": "Quilmes Oeste",
+    "features": [
+     [
+      "terreno",
+      "173 m²<br>de terreno"
+     ],
+     [
+      "sup",
+      "140 m²<br>cubiertos"
+     ],
+     [
+      "dorm",
+      "3<br>dormitorios"
+     ],
+     [
+      "bano",
+      "1<br>baño"
+     ],
+     [
+      "patio",
+      "Jardín y<br>terraza"
+     ],
+     [
+      "cochera",
+      "Cochera"
+     ]
+    ]
+   },
+   "app": {
+    "titulo": "Casa 4 Ambientes",
+    "tipo": "Casa",
+    "dir": "Rep. del Líbano 2985",
+    "zona": "Quilmes Oeste",
+    "f": [
+     "3 dormitorios",
+     "140 m² cubiertos",
+     "Jardín y terraza"
+    ]
+   },
+   "badge_en_flyer": null
+  },
+  "KP574412": {
+   "alta": "2026-12-02",
+   "precio_num": 380000,
+   "moneda": "usd",
+   "op": "V",
+   "fotos": {
+    "hero": "f2597c685b7730e15cd976d4d513f614",
+    "a": "ecdc72406d7c931c1a7dd7e41425e64c",
+    "b": "fe11208e2d49a4aeff28c652a36c3e18"
+   },
+   "badge": null,
+   "badge_desde": null,
+   "v": 3,
+   "flyer": {
+    "titulo": "CASA 5 AMBIENTES",
+    "operacion": "EN VENTA",
+    "subtitulo": "Con piscina, quincho y cochera",
+    "loc1": "Alte. G. Brown 2938",
+    "loc2": "Florencio Varela",
+    "features": [
+     [
+      "terreno",
+      "335 m²<br>de terreno"
+     ],
+     [
+      "sup",
+      "244 m²<br>cubiertos"
+     ],
+     [
+      "dorm",
+      "4<br>dormitorios"
+     ],
+     [
+      "bano",
+      "3 baños +<br>toilette"
+     ],
+     [
+      "pileta",
+      "Piscina y<br>quincho"
+     ],
+     [
+      "cochera",
+      "Cochera<br>x 2"
+     ]
+    ]
+   },
+   "app": {
+    "titulo": "Casa 5 Ambientes",
+    "tipo": "Casa",
+    "dir": "Alte. G. Brown 2938",
+    "zona": "Florencio Varela",
+    "f": [
+     "4 dormitorios",
+     "3 baños + toilette",
+     "Piscina y quincho"
+    ]
+   },
+   "badge_en_flyer": null
+  },
+  "KP574340": {
+   "alta": "2026-12-02",
+   "precio_num": 49900,
+   "moneda": "usd",
+   "op": "V",
+   "fotos": {
+    "hero": "6d414fbf9d19f33081870c5deab344e7",
+    "a": "6271523f4f952e5e2f5af1fecb69b47a",
+    "b": "86b87eeeae2288c2eaf54567a98d8ca5"
+   },
+   "badge": null,
+   "badge_desde": null,
+   "v": 3,
+   "flyer": {
+    "titulo": "LOTE CON LOCAL Y CASA",
+    "operacion": "EN VENTA",
+    "subtitulo": "A reciclar · Ideal inversión",
+    "loc1": "Int. P. Oliveri 2331",
+    "loc2": "Quilmes Oeste",
+    "features": [
+     [
+      "terreno",
+      "330 m²<br>de terreno"
+     ],
+     [
+      "oficina",
+      "Local<br>al frente"
+     ],
+     [
+      "amb",
+      "Casa a<br>reciclar"
+     ],
+     [
+      "patio",
+      "Lote<br>arbolado"
+     ]
+    ]
+   },
+   "app": {
+    "titulo": "Lote con Local y Casa",
+    "tipo": "Lote",
+    "dir": "Int. P. Oliveri 2331",
+    "zona": "Quilmes Oeste",
+    "f": [
+     "330 m² de terreno",
+     "Local al frente",
+     "Casa a reciclar"
+    ]
+   },
+   "badge_en_flyer": null
+  },
+  "KP574314": {
+   "alta": "2026-12-02",
+   "precio_num": 115000,
+   "moneda": "usd",
+   "op": "V",
+   "fotos": {
+    "hero": "956bff0fd6b1d845b07dba4ff642916c",
+    "a": "c11c87c02f2b2feede624df485721294",
+    "b": "ee71de006f84663d41ae3a19ed25bcf6"
+   },
+   "badge": null,
+   "badge_desde": null,
+   "v": 3,
+   "flyer": {
+    "titulo": "CASA / LOTE 397 M²",
+    "operacion": "EN VENTA",
+    "subtitulo": "Ideal inversor · Zonificación R2",
+    "loc1": "Cramer 665",
+    "loc2": "Bernal · Quilmes",
+    "features": [
+     [
+      "terreno",
+      "397 m²<br>de terreno"
+     ],
+     [
+      "sup",
+      "280 m²<br>cubiertos"
+     ],
+     [
+      "dorm",
+      "6<br>dormitorios"
+     ],
+     [
+      "bano",
+      "3<br>baños"
+     ],
+     [
+      "cochera",
+      "Cochera<br>x 2"
+     ]
+    ]
+   },
+   "app": {
+    "titulo": "Casa / Lote 397 m²",
+    "tipo": "Casa",
+    "dir": "Cramer 665",
+    "zona": "Bernal · Quilmes",
+    "f": [
+     "397 m² de terreno",
+     "6 dormitorios",
+     "Zonificación R2"
+    ]
+   },
+   "badge_en_flyer": null
+  },
+  "KP574313": {
+   "alta": "2026-12-02",
+   "precio_num": 110000,
+   "moneda": "usd",
+   "op": "V",
+   "fotos": {
+    "hero": "76aa44486ff5aaebbd4c3ba4c1110768",
+    "a": "392fb2b70bf9b0803e41ca845920bbd5",
+    "b": "76cb82b7cf1a89f9e635c359ff9843a2"
+   },
+   "badge": null,
+   "badge_desde": null,
+   "v": 3,
+   "flyer": {
+    "titulo": "LOTE / LOCAL 503 M²",
+    "operacion": "EN VENTA",
+    "subtitulo": "Ideal inversor · Bernal",
+    "loc1": "Cramer 665",
+    "loc2": "Bernal · Quilmes",
+    "features": [
+     [
+      "terreno",
+      "503 m²<br>totales"
+     ],
+     [
+      "oficina",
+      "Local<br>comercial"
+     ],
+     [
+      "altura",
+      "Gran potencial<br>constructivo"
+     ]
+    ]
+   },
+   "app": {
+    "titulo": "Lote / Local 503 m²",
+    "tipo": "Lote",
+    "dir": "Cramer 665",
+    "zona": "Bernal · Quilmes",
+    "f": [
+     "503 m² totales",
+     "Local comercial",
+     "Ideal inversor"
+    ]
+   },
+   "badge_en_flyer": null
+  },
+  "KP574075": {
+   "alta": "2026-12-02",
+   "precio_num": 1100000,
+   "moneda": "ars",
+   "op": "A",
+   "fotos": {
+    "hero": "ccafa7c7c140f2426df4d886de1bdf8f",
+    "a": "288d5d3644ab23568e5c2fb6c43f0bfb",
+    "b": "eef2c4cb5c99b1e5bfbb5f3dc1ed1f27"
+   },
+   "badge": null,
+   "badge_desde": null,
+   "v": 3,
+   "flyer": {
+    "titulo": "DEPARTAMENTO 2 AMBIENTES",
+    "operacion": "EN ALQUILER",
+    "subtitulo": "Con balcón · Bernal Centro",
+    "loc1": "Belgrano 365",
+    "loc2": "Bernal Centro · Quilmes",
+    "features": [
+     [
+      "piso",
+      "5.º piso"
+     ],
+     [
+      "dorm",
+      "1<br>dormitorio"
+     ],
+     [
+      "bano",
+      "1 baño +<br>toilette"
+     ],
+     [
+      "sup",
+      "54 m²<br>totales"
+     ],
+     [
+      "balcon",
+      "Balcón"
+     ]
+    ]
+   },
+   "app": {
+    "titulo": "Departamento 2 Ambientes",
+    "tipo": "Departamento",
+    "dir": "Belgrano 365",
+    "zona": "Bernal Centro · Quilmes",
+    "f": [
+     "5.º piso",
+     "1 dormitorio",
+     "Balcón"
+    ]
+   },
+   "badge_en_flyer": null
+  },
+  "KP573848": {
+   "alta": "2026-12-02",
+   "precio_num": 85000,
+   "moneda": "usd",
+   "op": "V",
+   "fotos": {
+    "hero": "4213334869ebfa973f2f04bd20eb8e5c",
+    "a": "21b8335f3486f40292e31aae4a9207c6",
+    "b": "f5408aa3276a51fd03ea38f547a58cda"
+   },
+   "badge": null,
+   "badge_desde": null,
+   "v": 3,
+   "flyer": {
+    "titulo": "LOTE 861 M² A LA LAGUNA",
+    "operacion": "EN VENTA",
+    "subtitulo": "Barrio Hudson Lagoon · Etapa II",
+    "loc1": "Hudson Lagoon",
+    "loc2": "Hudson · Berazategui",
+    "features": [
+     [
+      "terreno",
+      "861 m²<br>de terreno"
+     ],
+     [
+      "vista",
+      "Frente a<br>la laguna"
+     ],
+     [
+      "seguridad",
+      "Barrio<br>privado"
+     ],
+     [
+      "pileta",
+      "Crystal<br>Lagoon"
+     ]
+    ]
+   },
+   "app": {
+    "titulo": "Lote 861 m² a la laguna",
+    "tipo": "Lote",
+    "dir": "Hudson Lagoon",
+    "zona": "Hudson · Berazategui",
+    "f": [
+     "861 m² de terreno",
+     "Frente a la laguna",
+     "Barrio privado"
+    ]
+   },
+   "badge_en_flyer": null
+  },
+  "KP573602": {
+   "alta": "2026-12-02",
+   "precio_num": 64000,
+   "moneda": "usd",
+   "op": "V",
+   "fotos": {
+    "hero": "54b4019e52a011986cafb1ed45e7556c",
+    "a": "aab5ca7685a0f46b3fda514cd8e10f20",
+    "b": "abe5413387a48565646a4a7610d71dac"
+   },
+   "badge": null,
+   "badge_desde": null,
+   "v": 3,
+   "flyer": {
+    "titulo": "DEPARTAMENTO 4 AMBIENTES",
+    "operacion": "EN VENTA",
+    "subtitulo": "Piso alto con vista abierta · Apto crédito",
+    "loc1": "Av. H. Yrigoyen 572",
+    "loc2": "Quilmes Centro",
+    "features": [
+     [
+      "piso",
+      "15.º piso"
+     ],
+     [
+      "dorm",
+      "3<br>dormitorios"
+     ],
+     [
+      "bano",
+      "1 baño +<br>toilette"
+     ],
+     [
+      "sup",
+      "72 m²<br>totales"
+     ],
+     [
+      "vista",
+      "Vista<br>abierta"
+     ],
+     [
+      "credito",
+      "Apto<br>crédito"
+     ]
+    ]
+   },
+   "app": {
+    "titulo": "Departamento 4 Ambientes",
+    "tipo": "Departamento",
+    "dir": "Av. H. Yrigoyen 572",
+    "zona": "Quilmes Centro",
+    "f": [
+     "15.º piso",
+     "3 dormitorios",
+     "Apto crédito"
+    ]
+   },
+   "badge_en_flyer": null
+  },
+  "KP573462": {
+   "alta": "2026-12-02",
+   "precio_num": 13000,
+   "moneda": "usd",
+   "op": "V",
+   "fotos": {
+    "hero": "d3c5d1d6929a9514726d4bfbd6908220",
+    "a": "c8c21736aa238a1270ee1f459a6d0c2c",
+    "b": "c3965d71d18c59b5c05d7bc1ef477648"
+   },
+   "badge": null,
+   "badge_desde": null,
+   "v": 3,
+   "flyer": {
+    "titulo": "LOTE 700 M²",
+    "operacion": "EN VENTA",
+    "subtitulo": "Campos de la Enriqueta · Barrio náutico",
+    "loc1": "Ruta 2 km 65",
+    "loc2": "La Plata",
+    "features": [
+     [
+      "terreno",
+      "700 m²<br>de terreno"
+     ],
+     [
+      "vista",
+      "Acceso a<br>canales"
+     ],
+     [
+      "pileta",
+      "Amenities<br>con pileta"
+     ],
+     [
+      "seguridad",
+      "Barrio<br>cerrado"
+     ]
+    ]
+   },
+   "app": {
+    "titulo": "Lote 700 m²",
+    "tipo": "Lote",
+    "dir": "Ruta 2 km 65",
+    "zona": "Campos de la Enriqueta · La Plata",
+    "f": [
+     "700 m² de terreno",
+     "Acceso a canales",
+     "Barrio náutico"
+    ]
+   },
+   "badge_en_flyer": null
+  },
+  "KP573408": {
+   "alta": "2026-12-02",
+   "precio_num": 205000,
+   "moneda": "usd",
+   "op": "V",
+   "fotos": {
+    "hero": "8dc6a1b49e0bddef96f05d5f88c21937",
+    "a": "a6b3f6d57fe38ec770d13c996ea14497",
+    "b": "a4228fde5d85b5158ffbe46e691e329f"
+   },
+   "badge": null,
+   "badge_desde": null,
+   "v": 3,
+   "flyer": {
+    "titulo": "CASA 6 AMBIENTES",
+    "operacion": "EN VENTA",
+    "subtitulo": "Con jardín, pileta y cochera",
+    "loc1": "B. de Irigoyen 671",
+    "loc2": "Quilmes",
+    "features": [
+     [
+      "terreno",
+      "209 m²<br>de terreno"
+     ],
+     [
+      "sup",
+      "249 m²<br>cubiertos"
+     ],
+     [
+      "dorm",
+      "4<br>dormitorios"
+     ],
+     [
+      "bano",
+      "3<br>baños"
+     ],
+     [
+      "pileta",
+      "Pileta"
+     ],
+     [
+      "cochera",
+      "Cochera"
+     ]
+    ]
+   },
+   "app": {
+    "titulo": "Casa 6 Ambientes",
+    "tipo": "Casa",
+    "dir": "B. de Irigoyen 671",
+    "zona": "Quilmes",
+    "f": [
+     "4 dormitorios",
+     "3 baños",
+     "Jardín y pileta"
+    ]
+   },
+   "badge_en_flyer": null
+  },
+  "KP573220": {
+   "alta": "2026-12-02",
+   "precio_num": 2500,
+   "moneda": "usd",
+   "op": "A",
+   "fotos": {
+    "hero": "3280d8158792fb55cacd7c1b2ae23905",
+    "a": "fc952853e0842d9bab9949391517916b",
+    "b": "829ab75c95a67021afed98ca9117b775"
+   },
+   "badge": null,
+   "badge_desde": null,
+   "v": 3,
+   "flyer": {
+    "titulo": "LOCAL 130 M²",
+    "operacion": "EN ALQUILER",
+    "subtitulo": "Sobre avenida · Quilmes Centro",
+    "loc1": "Av. H. Yrigoyen 541",
+    "loc2": "Quilmes Centro",
+    "features": [
+     [
+      "sup",
+      "130 m²<br>cubiertos"
+     ],
+     [
+      "oficina",
+      "Sobre<br>avenida"
+     ],
+     [
+      "bano",
+      "1<br>baño"
+     ]
+    ]
+   },
+   "app": {
+    "titulo": "Local 130 m²",
+    "tipo": "Comercial",
+    "dir": "Av. H. Yrigoyen 541",
+    "zona": "Quilmes Centro",
+    "f": [
+     "130 m² cubiertos",
+     "Sobre avenida",
+     "1 baño"
+    ]
+   },
+   "badge_en_flyer": null
+  },
+  "KP573099": {
+   "alta": "2026-12-02",
+   "precio_num": 220000,
+   "moneda": "usd",
+   "op": "V",
+   "fotos": {
+    "hero": "c6e47f385c684469444066d0419f248a",
+    "a": "fa6e094177af8c2d60a2fcdcdab5831f",
+    "b": "6fba25896e250f96c871ae26ded10832"
+   },
+   "badge": null,
+   "badge_desde": null,
+   "v": 3,
+   "flyer": {
+    "titulo": "CASA 5 AMBIENTES",
+    "operacion": "EN VENTA",
+    "subtitulo": "Con cochera y jardín · Ranelagh",
+    "loc1": "Calle 361 N° 276",
+    "loc2": "Ranelagh · Berazategui",
+    "features": [
+     [
+      "terreno",
+      "235 m²<br>de terreno"
+     ],
+     [
+      "sup",
+      "183 m²<br>cubiertos"
+     ],
+     [
+      "dorm",
+      "4<br>dormitorios"
+     ],
+     [
+      "bano",
+      "2 baños +<br>toilette"
+     ],
+     [
+      "cochera",
+      "Cochera<br>x 2"
+     ],
+     [
+      "credito",
+      "Apto<br>crédito"
+     ]
+    ]
+   },
+   "app": {
+    "titulo": "Casa 5 Ambientes",
+    "tipo": "Casa",
+    "dir": "Calle 361 N° 276",
+    "zona": "Ranelagh · Berazategui",
+    "f": [
+     "4 dormitorios",
+     "2 baños + toilette",
+     "Cochera x 2"
+    ]
+   },
+   "badge_en_flyer": null
+  },
+  "KP573095": {
+   "alta": "2026-12-02",
+   "precio_num": 116000,
+   "moneda": "usd",
+   "op": "V",
+   "fotos": {
+    "hero": "d6566f544724536b5f9bb0b73871f90d",
+    "a": "a721e669b46d4847b5945528bfa21eaa",
+    "b": "64b8c75daa4b6290161ea3cd162a6ad0"
+   },
+   "badge": null,
+   "badge_desde": null,
+   "v": 3,
+   "flyer": {
+    "titulo": "DEPARTAMENTO 3 AMBIENTES",
+    "operacion": "EN VENTA",
+    "subtitulo": "Con cochera · Apto crédito",
+    "loc1": "Dr. S. Sallarés 259",
+    "loc2": "Florencio Varela",
+    "features": [
+     [
+      "piso",
+      "3.er piso"
+     ],
+     [
+      "dorm",
+      "2<br>dormitorios"
+     ],
+     [
+      "bano",
+      "1<br>baño"
+     ],
+     [
+      "sup",
+      "56 m²<br>totales"
+     ],
+     [
+      "cochera",
+      "Cochera"
+     ],
+     [
+      "credito",
+      "Apto<br>crédito"
+     ]
+    ]
+   },
+   "app": {
+    "titulo": "Departamento 3 Ambientes",
+    "tipo": "Departamento",
+    "dir": "Dr. S. Sallarés 259",
+    "zona": "Florencio Varela",
+    "f": [
+     "3.er piso",
+     "2 dormitorios",
+     "Cochera"
+    ]
+   },
+   "badge_en_flyer": null
+  },
+  "KP572987": {
+   "alta": "2026-12-02",
+   "precio_num": 85000,
+   "moneda": "usd",
+   "op": "V",
+   "fotos": {
+    "hero": "098701f78ac5e8db6798f6f0a21dfe4b",
+    "a": "05367fc58f6c695c707980c42c4b0111",
+    "b": "a21dcdb96ba1a5b3b3ad9bd4a36604b3"
+   },
+   "badge": null,
+   "badge_desde": null,
+   "v": 3,
+   "flyer": {
+    "titulo": "DEPARTAMENTO 2 AMBIENTES",
+    "operacion": "EN VENTA",
+    "subtitulo": "A estrenar · Bernal Centro",
+    "loc1": "Av. Avellaneda 137",
+    "loc2": "Bernal Centro · Quilmes",
+    "features": [
+     [
+      "piso",
+      "1.er piso"
+     ],
+     [
+      "dorm",
+      "1<br>dormitorio"
+     ],
+     [
+      "bano",
+      "1<br>baño"
+     ],
+     [
+      "sup",
+      "43 m²<br>totales"
+     ],
+     [
+      "balcon",
+      "Balcón"
+     ]
+    ]
+   },
+   "app": {
+    "titulo": "Departamento 2 Ambientes",
+    "tipo": "Departamento",
+    "dir": "Av. Avellaneda 137 · 1.º C",
+    "zona": "Bernal Centro · Quilmes",
+    "f": [
+     "A estrenar",
+     "1 dormitorio",
+     "43 m² totales"
+    ]
+   },
+   "badge_en_flyer": null
+  },
+  "KP572983": {
+   "alta": "2026-12-02",
+   "precio_num": 95000,
+   "moneda": "usd",
+   "op": "V",
+   "fotos": {
+    "hero": "366175d487cefcc724c4550f326779af",
+    "a": "d53a92fb9de9d0a00b0db8ae88507725",
+    "b": "4bbde2141eb9072d03f958fd627a2b13"
+   },
+   "badge": null,
+   "badge_desde": null,
+   "v": 3,
+   "flyer": {
+    "titulo": "DEPARTAMENTO 2 AMBIENTES",
+    "operacion": "EN VENTA",
+    "subtitulo": "A estrenar · Semipiso en Bernal Centro",
+    "loc1": "Av. Avellaneda 137",
+    "loc2": "Bernal Centro · Quilmes",
+    "features": [
+     [
+      "piso",
+      "1.er piso"
+     ],
+     [
+      "dorm",
+      "1<br>dormitorio"
+     ],
+     [
+      "bano",
+      "1<br>baño"
+     ],
+     [
+      "sup",
+      "44 m²<br>cubiertos"
+     ],
+     [
+      "balcon",
+      "Balcón"
+     ]
+    ]
+   },
+   "app": {
+    "titulo": "Departamento 2 Ambientes",
+    "tipo": "Departamento",
+    "dir": "Av. Avellaneda 137 · 1.º A",
+    "zona": "Bernal Centro · Quilmes",
+    "f": [
+     "A estrenar",
+     "1 dormitorio",
+     "44 m² cubiertos"
+    ]
+   },
+   "badge_en_flyer": null
+  },
+  "KP572896": {
+   "alta": "2026-12-02",
+   "precio_num": 40000,
+   "moneda": "usd",
+   "op": "V",
+   "fotos": {
+    "hero": "64445b4824d28cf3dfb7704698b113cb",
+    "a": "75812e2ad5b32b83c9c3262fd0ec912e",
+    "b": "1ed7d171b7a720bba63874694b23ce12"
+   },
+   "badge": null,
+   "badge_desde": null,
+   "v": 3,
+   "flyer": {
+    "titulo": "DEPARTAMENTO 2 AMBIENTES",
+    "operacion": "EN VENTA",
+    "subtitulo": "A estrenar · Planta baja con patio",
+    "loc1": "M. Á. Mauriño 658",
+    "loc2": "Bernal Oeste · Quilmes",
+    "features": [
+     [
+      "piso",
+      "Planta<br>baja"
+     ],
+     [
+      "dorm",
+      "1<br>dormitorio"
+     ],
+     [
+      "bano",
+      "1<br>baño"
+     ],
+     [
+      "sup",
+      "71 m²<br>totales"
+     ],
+     [
+      "patio",
+      "Patio"
+     ]
+    ]
+   },
+   "app": {
+    "titulo": "Departamento 2 Ambientes",
+    "tipo": "Departamento",
+    "dir": "M. Á. Mauriño 658",
+    "zona": "Bernal Oeste · Quilmes",
+    "f": [
+     "A estrenar",
+     "1 dormitorio",
+     "Patio"
+    ]
+   },
+   "badge_en_flyer": null
+  },
+  "KP572776": {
+   "alta": "2026-12-02",
+   "precio_num": 340000,
+   "moneda": "usd",
+   "op": "V",
+   "fotos": {
+    "hero": "a15e0293f9ccd206a560cfa172db1654",
+    "a": "4ff608d63448abc2c7b6c9f73980019c",
+    "b": "2da283a4a3ee86b314bdde610a3978e1"
+   },
+   "badge": null,
+   "badge_desde": null,
+   "v": 3,
+   "flyer": {
+    "titulo": "2 LOCALES · 130 M²",
+    "operacion": "EN VENTA",
+    "subtitulo": "Sobre avenida · Quilmes Centro",
+    "loc1": "Av. H. Yrigoyen 541",
+    "loc2": "Quilmes Centro",
+    "features": [
+     [
+      "sup",
+      "130 m²<br>cubiertos"
+     ],
+     [
+      "oficina",
+      "2 locales<br>juntos o separados"
+     ],
+     [
+      "bano",
+      "1<br>baño"
+     ]
+    ]
+   },
+   "app": {
+    "titulo": "2 Locales 130 m²",
+    "tipo": "Comercial",
+    "dir": "Av. H. Yrigoyen 541",
+    "zona": "Quilmes Centro",
+    "f": [
+     "130 m² cubiertos",
+     "Sobre avenida",
+     "2 locales"
+    ]
+   },
+   "badge_en_flyer": null
+  },
+  "KP572219": {
+   "alta": "2026-12-02",
+   "precio_num": 190000,
+   "moneda": "usd",
+   "op": "V",
+   "fotos": {
+    "hero": "a51f016b1b1617b9d2389d8ec43f8701",
+    "a": "a500413f2b75c10bb5579d07d27e801b",
+    "b": "5062f8c982c98ab2e1dcf06381d4da09"
+   },
+   "badge": null,
+   "badge_desde": null,
+   "v": 3,
+   "flyer": {
+    "titulo": "CASA 5 AMBIENTES",
+    "operacion": "EN VENTA",
+    "subtitulo": "Con piscina, quincho y cochera",
+    "loc1": "Dr. S. Mazza 3368",
+    "loc2": "Quilmes Oeste",
+    "features": [
+     [
+      "terreno",
+      "505 m²<br>de terreno"
+     ],
+     [
+      "sup",
+      "300 m²<br>cubiertos"
+     ],
+     [
+      "dorm",
+      "3<br>dormitorios"
+     ],
+     [
+      "bano",
+      "3<br>baños"
+     ],
+     [
+      "pileta",
+      "Piscina y<br>quincho"
+     ],
+     [
+      "cochera",
+      "Cochera"
+     ]
+    ]
+   },
+   "app": {
+    "titulo": "Casa 5 Ambientes",
+    "tipo": "Casa",
+    "dir": "Dr. S. Mazza 3368",
+    "zona": "Quilmes Oeste",
+    "f": [
+     "3 dormitorios",
+     "3 baños",
+     "Piscina y quincho"
+    ]
+   },
+   "badge_en_flyer": null
+  },
+  "KP572011": {
+   "alta": "2026-12-02",
+   "precio_num": 185000,
+   "moneda": "usd",
+   "op": "V",
+   "fotos": {
+    "hero": "1d2e21114ed5cd1ba54ddbd61d492a61",
+    "a": "e8688ef94aee4a6834968aceb1fca492",
+    "b": "646b01e9d78514f9316fdde306c321af"
+   },
+   "badge": null,
+   "badge_desde": null,
+   "v": 3,
+   "flyer": {
+    "titulo": "CASA 4 AMBIENTES",
+    "operacion": "EN VENTA",
+    "subtitulo": "Con jardín, pileta y cochera doble",
+    "loc1": "Urrestarazu 2739",
+    "loc2": "Quilmes Oeste",
+    "features": [
+     [
+      "terreno",
+      "416 m²<br>de terreno"
+     ],
+     [
+      "sup",
+      "133 m²<br>cubiertos"
+     ],
+     [
+      "dorm",
+      "3<br>dormitorios"
+     ],
+     [
+      "bano",
+      "1 baño +<br>toilette"
+     ],
+     [
+      "pileta",
+      "Pileta"
+     ],
+     [
+      "cochera",
+      "Cochera<br>doble"
+     ]
+    ]
+   },
+   "app": {
+    "titulo": "Casa 4 Ambientes",
+    "tipo": "Casa",
+    "dir": "Urrestarazu 2739",
+    "zona": "Quilmes Oeste",
+    "f": [
+     "3 dormitorios",
+     "Pileta",
+     "Cochera doble"
+    ]
+   },
+   "badge_en_flyer": null
+  }
+ }
+}
