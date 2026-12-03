@@ -1,6 +1,9 @@
 {
-  "name": "Mi Veltri · Melisa",
+  "id": "./?app=miveltri",
+  "name": "Mi Veltri",
   "short_name": "Mi Veltri",
+  "description": "Mi Veltri · Melisa Mayolo",
+  "lang": "es-AR",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
