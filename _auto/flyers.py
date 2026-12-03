@@ -95,6 +95,8 @@ def main():
              "precio": precio_txt(p['precio_num'], p['moneda']), "dir": a['dir'], "zona": a['zona'], "f": a['f'],
              "n": int(pid[2:])}
         if p.get('v', 1) > 1: e['v'] = p['v']
+        b = badge_vigente(p)
+        if b: e['b'] = b  # etiqueta para la app (NUEVO INGRESO / BAJÓ DE PRECIO)
         D.append(e)
     ip = os.path.join(ROOT, 'index.html')
     s = open(ip, encoding='utf8').read()
