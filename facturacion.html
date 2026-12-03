@@ -729,8 +729,9 @@ function openCerro(o){
     if(!d.valor){$('#c-err').textContent='Poné el valor final de la operación.';return}
     if(!h){$('#c-err').textContent='Elegí al menos una punta con su %.';return}
     o.estado='cerrada';o.fechaCierre=f;o.valor=d.valor;o.pv=d.pv;o.pc=d.pc;o.honorarios=h;delete o.parte;save();
-    year=+f.slice(0,4);selMonth=+f.slice(5,7)-1;closeModal();render();confetti();
-    toast(`¡Felicitaciones! Sumaste ${usd(h)}`,'trophy');
+    year=+f.slice(0,4);selMonth=+f.slice(5,7)-1;closeModal();render();
+    if(top!==self){try{parent.postMessage({mv:'cerrada',h},location.origin)}catch(e){}}
+    else{confetti();toast(`¡Felicitaciones! Sumaste ${usd(h)}`,'trophy')}
   };
   upd();
 }
