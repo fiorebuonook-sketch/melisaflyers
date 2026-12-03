@@ -553,6 +553,38 @@ body.client #asig,body.client .asb{display:none!important}
 .hm-fio b{display:block;font-weight:600;font-size:15px;color:var(--g)}
 .hm-fio small{display:block;font-size:12.5px;color:var(--mut);margin-top:2px}
 .hm-fio>i{font-size:22px;color:var(--gold)}
+/* premium */
+@keyframes avSpin{to{transform:rotate(360deg)}}
+@keyframes avHalo{0%,100%{transform:scale(1);opacity:.75}50%{transform:scale(1.045);opacity:.12}}
+.av.hm-av,.kav{position:relative;isolation:isolate;background:none!important}
+.av.hm-av{padding:5px}
+.av.hm-av:before,.kav:before{content:'';position:absolute;inset:0;border-radius:50%;z-index:-1;-webkit-mask:none;mask:none;background:conic-gradient(from 0deg,#8C7444,#D4BC8C 10%,#FFF4DA 18%,#D4BC8C 26%,#B89A62 42%,#7E6840 55%,#B89A62 68%,#F2E0B8 80%,#C7AC74 90%,#8C7444);animation:avSpin 6s linear infinite!important}
+.av.hm-av:after,.kav:after{content:'';position:absolute;inset:-10px;border-radius:50%;border:1px solid rgba(184,154,98,.5);pointer-events:none;animation:avHalo 3.4s ease-in-out infinite!important}
+.nav a .nav-av{position:relative;isolation:isolate}
+.nav a[aria-current=page] .nav-av{background:none}
+.nav a[aria-current=page] .nav-av:before{content:'';position:absolute;inset:0;border-radius:50%;z-index:-1;background:conic-gradient(#8C7444,#FFF4DA 20%,#B89A62 45%,#F2E0B8 75%,#8C7444);animation:avSpin 4s linear infinite!important}
+/* "Melisa." con brillo dorado */
+.hm-hi em{padding-right:.08em;background:linear-gradient(100deg,#B89A62 0%,#B89A62 38%,#F4E4C1 50%,#B89A62 62%,#B89A62 100%);background-size:260% 100%;background-position:100% 0;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent;animation:emShine 7s ease-in-out 1.2s infinite!important}
+@keyframes emShine{0%,45%{background-position:100% 0}85%,100%{background-position:0 0}}
+/* barra del objetivo con destello */
+.hm-track{height:4px}
+.hm-track i{position:relative;overflow:hidden;background:linear-gradient(90deg,#B89A62,#EAD7AE)}
+.hm-track i:after{content:'';position:absolute;top:0;bottom:0;left:0;width:45%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.85),transparent);transform:translateX(-110%);animation:barShine 3s ease-in-out 1.8s infinite!important}
+@keyframes barShine{0%{transform:translateX(-110%)}55%,100%{transform:translateX(260%)}}
+/* reflejo suave que cruza la tarjeta del objetivo */
+.hm-goal:after{content:'';position:absolute;top:-40%;bottom:-40%;left:0;width:38%;background:linear-gradient(100deg,transparent,rgba(244,228,193,.09),transparent);transform:translateX(-160%) rotate(8deg);pointer-events:none;animation:cardSheen 8s ease-in-out 2.5s infinite!important}
+@keyframes cardSheen{0%{transform:translateX(-160%) rotate(8deg)}35%,100%{transform:translateX(420%) rotate(8deg)}}
+/* entrada escalonada del inicio */
+@keyframes hmUp{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+#home>.hm-top,#home>.hm-goal,#home>.hm-sec,#home>.rail,#home>.acc,#home>.hm-fio{animation:hmUp .9s cubic-bezier(.22,1,.36,1) backwards!important}
+#home>.hm-goal{animation-delay:.12s!important}
+#home>.hm-sec{animation-delay:.22s!important}
+#home>.rail{animation-delay:.28s!important}
+#home>.acc{animation:none!important}
+#home>.acc a{animation:hmUp .8s cubic-bezier(.22,1,.36,1) backwards!important}
+#home>.acc a:nth-child(1){animation-delay:.34s!important}#home>.acc a:nth-child(2){animation-delay:.4s!important}#home>.acc a:nth-child(3){animation-delay:.46s!important}
+#home>.acc a:nth-child(4){animation-delay:.52s!important}#home>.acc a:nth-child(5){animation-delay:.58s!important}#home>.acc a:nth-child(6){animation-delay:.64s!important}
+#home>.hm-fio{animation-delay:.72s!important}
 /* títulos de sección */
 .ptitle{max-width:1100px;margin:0 auto;padding:22px 18px 4px}
 .ptitle h1,.ptitle2{font-family:'EB Garamond',serif;font-weight:400;font-size:38px;line-height:1.05;color:var(--g);margin:0}
