@@ -767,7 +767,7 @@ function openSettings(welcome){
   box.onchange=e=>{if(e.target.id!=='s-imp')return;const file=e.target.files[0];if(!file)return;
     file.text().then(t=>{const d=JSON.parse(t);if(!d.ops)throw 0;if(confirm('Esto reemplaza los datos actuales por los de la copia. ¿Seguir?')){S=d;save();closeModal();selMonth=null;render();toast('Copia restaurada')}}).catch(()=>{$('#s-err').textContent='Ese archivo no es una copia válida.'})};
   box.onclick=e=>{
-    if(e.target.closest('#s-link')){const l=location.origin+location.pathname+'#k='+syncKey;(navigator.clipboard?navigator.clipboard.writeText(l):Promise.reject()).then(()=>toast('Link copiado. Abrilo en tu otro aparato','link')).catch(()=>prompt('Copiá este link y abrilo en tu otro aparato:',l));return}
+    if(e.target.closest('#s-link')){const l=location.origin+location.pathname.replace(/facturacion\.html$/,'')+'#k='+syncKey;(navigator.clipboard?navigator.clipboard.writeText(l):Promise.reject()).then(()=>toast('Link copiado. Abrilo en tu otro aparato','link')).catch(()=>prompt('Copiá este link y abrilo en tu otro aparato:',l));return}
     if(e.target.closest('#s-exp')){const b=new Blob([JSON.stringify(S,null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=`facturacion-${(S.nombre||'agente').replace(/\s+/g,'-').toLowerCase()}-${today()}.json`;a.click();toast('Copia descargada','download');return}
     if(!e.target.closest('#s-ok'))return;
     const o=num($('#s-obj').value);
