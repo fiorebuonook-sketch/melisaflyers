@@ -709,15 +709,15 @@ body.client .clima,body.client .semana{display:none!important}
 /* ===== modo fiesta (1/12 al 6/1) ===== */
 .luces,#nieve{display:none}
 body.fiesta #nieve{display:block;position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1}
-body.fiesta .luces{display:block;position:absolute;left:0;right:0;bottom:2px;height:40px;pointer-events:none;z-index:2}
-body.fiesta .hero{padding-bottom:30px}
+body.fiesta.navidad .luces{display:block;position:absolute;left:0;right:0;bottom:2px;height:40px;pointer-events:none;z-index:2}
+body.fiesta.navidad .hero{padding-bottom:30px}
 body.fiesta .hero .brand{position:relative;z-index:3}
 .luces svg{display:block}
 .luces .b{animation:tw 2.4s ease-in-out infinite}
 .luces .b:nth-child(3n){animation-delay:.8s}.luces .b:nth-child(3n+1){animation-delay:1.6s}
 @keyframes tw{0%,100%{opacity:1}50%{opacity:.35}}
 .bola{display:none}
-body.fiesta .bola{display:block;position:absolute;right:4px;bottom:8px;width:30px;height:30px;border-radius:50%;z-index:4;background:radial-gradient(circle at 35% 30%,#fff4da,#D4BC8C 50%,#7e6840);box-shadow:0 5px 12px rgba(0,0,0,.3);border:2px solid var(--cream);animation:bolaS 3s ease-in-out infinite;transform-origin:50% -6px}
+body.fiesta.navidad .bola{display:block;position:absolute;right:4px;bottom:8px;width:30px;height:30px;border-radius:50%;z-index:4;background:radial-gradient(circle at 35% 30%,#fff4da,#D4BC8C 50%,#7e6840);box-shadow:0 5px 12px rgba(0,0,0,.3);border:2px solid var(--cream);animation:bolaS 3s ease-in-out infinite;transform-origin:50% -6px}
 body.fiesta .bola:before{content:'';position:absolute;left:50%;top:-6px;width:9px;height:7px;margin-left:-4.5px;background:#B89A62;border-radius:2px}
 @keyframes bolaS{0%,100%{transform:rotate(-7deg)}50%{transform:rotate(7deg)}}
 body.fiesta .hm-frase b{color:var(--gold);font-weight:600;font-style:normal}
@@ -729,7 +729,7 @@ body:has(#home:not([hidden])) .hero .stats{display:flex!important;justify-conten
 .hero .stats div+div{border-left:1px solid rgba(226,207,159,.25)}
 .hero .stats b{display:inline!important;font-family:'EB Garamond',serif;font-size:19px;color:var(--gold2);font-weight:600}
 .hero .stats span{font-size:10px;letter-spacing:.8px;text-transform:uppercase;color:rgba(250,243,235,.75)}
-body.fiesta:has(#home:not([hidden])) .hero{padding-bottom:38px}
+body.fiesta.navidad:has(#home:not([hidden])) .hero{padding-bottom:38px}
 </style><script>(function(){var m=location.hash.match(/k=([A-Za-z0-9_-]{20,64})/);if(m){try{localStorage.setItem('veltri-sync-key',m[1])}catch(e){}history.replaceState(null,'',location.pathname+location.search)}})()</script></head><body><div id="mvSplash" aria-hidden="true"><svg viewBox="0 0 120 120"><path d="M14 24h26M27 24l33 76 33-76M80 24h26" fill="none" stroke="#D4BC8C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Mi Veltri</b><small>PROPIEDADES</small></div>
 <script>(function(){var s=document.getElementById('mvSplash'),h=location.hash,seen=false;try{seen=!!sessionStorage.getItem('mvs')}catch(e){}
 if(h==='#contacto'||h==='#propiedades'||seen){s.remove();return}try{sessionStorage.setItem('mvs','1')}catch(e){}
@@ -1075,7 +1075,7 @@ $('#aq').oninput=asig;$('#ach').onclick=e=>{const b=e.target.closest('button');i
 /* Modo fiesta: del 1/12 al 6/1. Navidad hasta el 30/12; Año Nuevo del 31/12 al 6/1. ?fiesta=nav|anio para probar */
 (function(){const d=new Date(),m=d.getMonth()+1,dd=d.getDate(),q=new URLSearchParams(location.search).get('fiesta');
   let modo=q||((m===12&&dd>=31)||(m===1&&dd<=6)?'anio':(m===12?'nav':''));if(!modo||modo==='no')return;
-  document.body.classList.add('fiesta');
+  document.body.classList.add('fiesta');document.body.classList.toggle('navidad',modo==='nav');
   const lu=document.querySelector('.luces'),LW=(lu.parentNode.clientWidth||innerWidth),sp=26,span=sp*4,cols2=['#f3dc9a','#d9434a','#f3dc9a','#4fb07e'];let path='',bs='',k=0;
   for(let X=0;X<=LW+span;X+=2){const t=(X%span)/span;const Y=6+18*Math.sin(Math.PI*t);path+=(X?' L':'M')+X+' '+Y.toFixed(1)}
   for(let X=sp/2;X<LW;X+=sp){const t=(X%span)/span,Y=6+18*Math.sin(Math.PI*t),c=cols2[k++%4];bs+=`<g class="b"><circle cx="${X}" cy="${Y+7}" r="7" fill="${c}" opacity=".22"/><rect x="${X-1.6}" y="${Y}" width="3.2" height="2.6" fill="#333"/><ellipse cx="${X}" cy="${Y+6.5}" rx="3" ry="4.4" fill="${c}"/></g>`}
